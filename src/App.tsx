@@ -187,7 +187,7 @@ export function App() {
   return (
     <div className="min-h-screen w-full bg-[#241118] flex justify-center">
       {/* Mobile-First Storybook Stage (360px - 430px primary) */}
-      <div className="relative min-h-screen w-full max-w-[430px] overflow-x-hidden bg-[#FFF8F0] shadow-2xl">
+      <div className="relative min-h-screen w-full max-w-[430px] overflow-x-clip bg-[#FFF8F0] shadow-2xl">
         {/* Loading Splash */}
         <AnimatePresence>
           {loading && (

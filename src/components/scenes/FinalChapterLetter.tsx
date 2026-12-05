@@ -84,7 +84,7 @@ export const FinalChapterLetter: React.FC<FinalChapterProps> = ({
   }
 
   return (
-    <div className="relative min-h-[calc(100vh-56px)] overflow-hidden bg-gradient-to-b from-[#171123] via-[#2F1B3A] to-[#6B2737] px-4 pb-24 pt-4 text-[#FFF7EE]">
+    <div className="relative min-h-[calc(100vh-56px)] overflow-x-clip bg-gradient-to-b from-[#171123] via-[#2F1B3A] to-[#6B2737] px-4 pb-16 pt-4 text-[#FFF7EE]">
       <FloatingParticles variant="stars" count={24} />
 
       <div className="relative z-20 mx-auto max-w-[390px] space-y-4">

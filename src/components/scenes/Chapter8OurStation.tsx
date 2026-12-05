@@ -86,7 +86,7 @@ export const Chapter8OurStation: React.FC<Chapter8Props> = ({
   }
 
   return (
-    <div className="relative min-h-[calc(100vh-56px)] overflow-hidden bg-gradient-to-b from-[#FFE6C7] via-[#F9C69F] to-[#E6979C] px-4 pb-24 pt-4 text-[#4A1A25]">
+    <div className="relative min-h-[calc(100vh-56px)] overflow-x-clip bg-gradient-to-b from-[#FFE6C7] via-[#F9C69F] to-[#E6979C] px-4 pb-16 pt-4 text-[#4A1A25]">
       <FloatingParticles variant="petals" count={16} />
 
       <div className="relative z-20 mx-auto max-w-[390px] space-y-3.5">

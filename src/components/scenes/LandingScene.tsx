@@ -16,7 +16,7 @@ export const LandingScene: React.FC<LandingSceneProps> = ({
   onResume,
 }) => {
   return (
-    <div className="relative flex min-h-[calc(100vh-56px)] flex-col justify-between overflow-hidden bg-gradient-to-b from-[#FFF8F0] via-[#FCE0D4] to-[#F2B5BE] px-5 pb-10 pt-6">
+    <div className="relative flex min-h-[calc(100vh-56px)] flex-col justify-between overflow-x-clip bg-gradient-to-b from-[#FFF8F0] via-[#FCE0D4] to-[#F2B5BE] px-5 pb-10 pt-6">
       <FloatingParticles variant="petals" count={16} />
 
       {/* Warm Sunset Illustration */}

@@ -7,13 +7,19 @@
     --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   }
 
-  html,
+  html {
+    overflow-x: clip;
+  }
+
   body {
     font-family: var(--font-sans);
-    overflow-x: hidden;
+    overflow-x: clip;
     -webkit-tap-highlight-color: transparent;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  button {
     touch-action: manipulation;
-    overscroll-behavior-y: contain;
   }
 }
 

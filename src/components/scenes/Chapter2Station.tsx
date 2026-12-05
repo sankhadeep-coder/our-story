@@ -44,7 +44,7 @@ export const Chapter2Station: React.FC<Chapter2Props> = ({
   }
 
   return (
-    <div className="relative min-h-[calc(100vh-56px)] overflow-hidden bg-gradient-to-b from-[#FCE0C0] via-[#F3B796] to-[#DC8A94] px-4 pb-24 pt-4 text-[#4A1A25]">
+    <div className="relative min-h-[calc(100vh-56px)] overflow-x-clip bg-gradient-to-b from-[#FCE0C0] via-[#F3B796] to-[#DC8A94] px-4 pb-16 pt-4 text-[#4A1A25]">
       <FloatingParticles variant="petals" count={10} />
 
       <div className="relative z-20 mx-auto max-w-[390px] space-y-4">

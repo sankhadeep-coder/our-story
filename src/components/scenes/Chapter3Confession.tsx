@@ -43,7 +43,7 @@ export const Chapter3Confession: React.FC<Chapter3Props> = ({
   }, [stage])
 
   return (
-    <div className="relative min-h-[calc(100vh-56px)] overflow-hidden bg-gradient-to-b from-[#2B1B38] via-[#592E53] to-[#C87D87] px-4 pb-24 pt-4 text-[#FFF7F2]">
+    <div className="relative min-h-[calc(100vh-56px)] overflow-x-clip bg-gradient-to-b from-[#2B1B38] via-[#592E53] to-[#C87D87] px-4 pb-16 pt-4 text-[#FFF7F2]">
       <FloatingParticles variant="stars" count={18} />
 
       <div className="relative z-20 mx-auto max-w-[390px] space-y-4">

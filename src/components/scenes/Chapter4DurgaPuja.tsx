@@ -104,7 +104,7 @@ export const Chapter4DurgaPuja: React.FC<Chapter4Props> = ({
   }
 
   return (
-    <div className="relative min-h-[calc(100vh-56px)] overflow-hidden bg-gradient-to-b from-[#4B1628] via-[#8B2B3F] to-[#E58A54] px-4 pb-24 pt-4 text-[#FFF7EE]">
+    <div className="relative min-h-[calc(100vh-56px)] overflow-x-clip bg-gradient-to-b from-[#4B1628] via-[#8B2B3F] to-[#E58A54] px-4 pb-16 pt-4 text-[#FFF7EE]">
       <FloatingParticles variant="sparkles" count={16} />
 
       <div className="relative z-20 mx-auto max-w-[390px] space-y-3.5">

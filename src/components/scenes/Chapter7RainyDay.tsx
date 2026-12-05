@@ -72,7 +72,7 @@ export const Chapter7RainyDay: React.FC<Chapter7Props> = ({
   }
 
   return (
-    <div className="relative min-h-[calc(100vh-56px)] overflow-hidden bg-gradient-to-b from-[#3E4859] via-[#596173] to-[#877D8E] px-4 pb-24 pt-4 text-[#F6F2F4]">
+    <div className="relative min-h-[calc(100vh-56px)] overflow-x-clip bg-gradient-to-b from-[#3E4859] via-[#596173] to-[#877D8E] px-4 pb-16 pt-4 text-[#F6F2F4]">
       <FloatingParticles variant="rain" count={allOpened ? 8 : 22} />
 
       <div className="relative z-20 mx-auto max-w-[390px] space-y-4">

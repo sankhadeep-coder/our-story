@@ -34,7 +34,7 @@ export const Chapter1Bedroom: React.FC<Chapter1Props> = ({
   }
 
   return (
-    <div className="relative min-h-[calc(100vh-56px)] overflow-hidden bg-gradient-to-b from-[#FFE6CE] via-[#F9CBB9] to-[#EFA6AE] px-4 pb-24 pt-4 text-[#4A1A25]">
+    <div className="relative min-h-[calc(100vh-56px)] overflow-x-clip bg-gradient-to-b from-[#FFE6CE] via-[#F9CBB9] to-[#EFA6AE] px-4 pb-16 pt-4 text-[#4A1A25]">
       <FloatingParticles variant="sparkles" count={12} />
 
       <div className="relative z-20 mx-auto max-w-[390px] space-y-4">

@@ -72,7 +72,7 @@ export const Chapter6Scrapbook: React.FC<Chapter6Props> = ({
   }
 
   return (
-    <div className="paper-texture relative min-h-[calc(100vh-56px)] overflow-hidden bg-gradient-to-b from-[#FFF6EB] via-[#FBE2D0] to-[#F3C4C7] px-4 pb-24 pt-4 text-[#4A1A25]">
+    <div className="paper-texture relative min-h-[calc(100vh-56px)] overflow-x-clip bg-gradient-to-b from-[#FFF6EB] via-[#FBE2D0] to-[#F3C4C7] px-4 pb-16 pt-4 text-[#4A1A25]">
       <div className="relative z-20 mx-auto max-w-[390px] space-y-4">
         <div className="text-center">
           <span className="inline-block rounded-full bg-white/80 px-3 py-0.5 text-[11px] font-bold tracking-widest uppercase text-[#8B3A4A]">
