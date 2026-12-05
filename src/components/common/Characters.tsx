@@ -49,7 +49,7 @@ export const HerCharacter: React.FC<HerProps> = ({
     >
       {/* Back Hair */}
       <path
-        d="M28 52 C22 78, 22 118, 30 132 C38 124, 42 104, 44 82 L76 82 C78 104, 82 124, 90 132 C98 118, 98 78, 92 52 C88 30, 32 30, 28 52 Z"
+        d="M28 52 C22 78, 22 118, 30 132 C38 124, 42 104, 44 82 L76 82 C78 104, 82 124, 90 132 C98 118, 98 78, 92 52 C88 14, 32 14, 28 52 Z"
         fill="#2A1B22"
       />
       {/* Shadow under feet */}
@@ -115,7 +115,7 @@ export const HerCharacter: React.FC<HerProps> = ({
 
       {/* Hair Bangs */}
       <path
-        d="M36 46 C36 25, 84 25, 84 46 C77 36, 67 35, 60 40 C51 35, 42 38, 36 46 Z"
+        d="M35 47 C34 11, 86 11, 85 47 C77 35, 67 34, 60 39 C51 34, 42 36, 35 47 Z"
         fill="#2A1B22"
       />
       {/* Cute Bindi for Puja */}
@@ -260,8 +260,15 @@ export const HimCharacter: React.FC<HimProps> = ({
 
       {/* Hair */}
       <path
-        d="M36 44 C35 20, 86 18, 84 44 C78 33, 66 30, 56 32 C46 34, 40 38, 36 44 Z"
+        d="M35 45 C33 8, 87 8, 85 45 C80 33, 70 28, 60 31 C50 28, 40 33, 35 45 Z"
         fill="#1E171D"
+      />
+      <path
+        d="M42 26 Q56 14 75 23"
+        fill="none"
+        stroke="#2E242C"
+        strokeWidth="3"
+        strokeLinecap="round"
       />
 
       {/* Blush / Sweat drop if nervous */}

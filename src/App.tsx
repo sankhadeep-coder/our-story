@@ -13,7 +13,6 @@ import {
   saveProgress,
 } from './utils/storage'
 import { TopBar } from './components/common/TopBar'
-import { MusicPlayer } from './components/common/MusicPlayer'
 import { ChapterMapModal } from './components/common/ChapterMapModal'
 import { MemoryAlbumModal } from './components/common/MemoryAlbumModal'
 import { SecretsModal } from './components/common/SecretsModal'
@@ -232,16 +231,24 @@ export function App() {
           )}
         </AnimatePresence>
 
-        {/* Persistent Top Date & Utility Bar */}
+        {/* Persistent Top Date, Music & Utility Bar */}
         <TopBar
           currentChapter={progress.currentChapter}
           discoveredCount={progress.discoveredSecrets.length}
           albumCount={photos.length}
+          isPlaying={isPlaying}
+          isMuted={isMuted}
+          volume={volume}
+          trackId={trackId}
           onOpenChapters={() => setShowChapters(true)}
           onOpenAlbum={() =>
             setAlbumChapter(progress.currentChapter === 'landing' ? 'ch1' : progress.currentChapter)
           }
           onOpenSecrets={() => setShowSecrets(true)}
+          onTogglePlay={handleTogglePlay}
+          onToggleMute={handleToggleMute}
+          onVolumeChange={handleVolumeChange}
+          onSelectTrack={handleSelectTrack}
         />
 
         {/* Active Scene */}
@@ -360,18 +367,6 @@ export function App() {
             </motion.div>
           </AnimatePresence>
         </main>
-
-        {/* Floating Music Player */}
-        <MusicPlayer
-          isPlaying={isPlaying}
-          isMuted={isMuted}
-          volume={volume}
-          trackId={trackId}
-          onTogglePlay={handleTogglePlay}
-          onToggleMute={handleToggleMute}
-          onVolumeChange={handleVolumeChange}
-          onSelectTrack={handleSelectTrack}
-        />
 
         {/* Modals */}
         <AnimatePresence>
